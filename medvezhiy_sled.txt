@@ -1,1 +1,1 @@
-sri-number-justify-wave.trycloudflare.com
+outputs-zone-foo-reference.trycloudflare.com
